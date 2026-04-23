@@ -1,0 +1,12 @@
+# Large data and model artifacts — regenerate locally, do not commit
+data/
+assets/checkpoints/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
